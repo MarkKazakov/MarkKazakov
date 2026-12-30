@@ -1,12 +1,8 @@
 # Mark Kazakov
 
-**Software Engineer · Mobile Development Specialist**
+**Android, iOS, and the Kotlin in between.**
 
-I build mobile applications, developer tools and cross-platform software. My primary focus is native Android and iOS development and Kotlin Multiplatform.
-
-I'm particularly interested in mobile architecture, developer productivity, and how AI is changing the way we build software.
-
-I also run [ProMobile.dev](https://promobile.dev), an independent publication dedicated to mobile engineering.
+I build mobile apps and developer tools, and I write about mobile engineering at [ProMobile.dev](https://promobile.dev).
 
 In my spare time, I make mods for computer games.
 
@@ -21,8 +17,6 @@ In my spare time, I make mods for computer games.
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 ### Technical writing
-
-I cover industry news, write tutorials and share my thoughts on software engineering at [ProMobile.dev](https://promobile.dev).
 
 Selected articles and tutorials:
 
